@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Reeve.PluginAuthoring.TestKit/Reeve.PluginAuthoring.TestKit.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SamplePlugins/Reeve.Plugins.Sample/Reeve.Plugins.Sample.csproj" />
+    <Project Path="tests/SamplePlugins/Reeve.Plugins.TwoFactories/Reeve.Plugins.TwoFactories.csproj" />
+    <Project Path="tests/Reeve.PluginAuthoring.TestKit.Tests/Reeve.PluginAuthoring.TestKit.Tests.csproj" />
+  </Folder>
+</Solution>

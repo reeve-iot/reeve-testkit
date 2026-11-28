@@ -1,0 +1,17 @@
+## .NET build output
+bin/
+obj/
+artifacts/
+
+## Test results
+TestResults/
+
+## IDE
+.vs/
+.vscode/
+.idea/
+*.user
+
+## OS
+.DS_Store
+Thumbs.db

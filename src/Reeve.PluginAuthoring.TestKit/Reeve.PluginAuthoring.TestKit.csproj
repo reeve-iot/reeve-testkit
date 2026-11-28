@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <PackageId>Reeve.PluginAuthoring.TestKit</PackageId>
+    <Description>In-process test harness and recording fakes for Reeve plugins. Loads a plugin DLL into its own load context, creates it through its factory, and records what it does through fakes of IPluginHostServices, the issue registry, the audit sink and the device event sink.</Description>
+    <PackageTags>reeve;plugin;testing;test-harness;fakes</PackageTags>
+    <EnableTrimAnalyzer>true</EnableTrimAnalyzer>
+    <EnableAotAnalyzer>true</EnableAotAnalyzer>
+    <WarningsAsErrors>$(WarningsAsErrors);$(ReeveAotAnalyzerErrors)</WarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Reeve.PluginAbstractions" Version="$(ReeveSdkVersion)" />
+  </ItemGroup>
+
+</Project>
