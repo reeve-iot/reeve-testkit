@@ -5,6 +5,8 @@ It loads your plugin DLL into a load context of its own, creates the plugin thro
 in-memory `IPluginHostServices` whose fakes record what the plugin does. Tests run with `dotnet test`, offline, with no
 Reeve backend, Docker or network.
 
+Part of [Reeve](https://reeve-iot.dev). Available on [NuGet](https://www.nuget.org/packages/Reeve.PluginAuthoring.TestKit).
+
 ## Installation
 
 ```bash
