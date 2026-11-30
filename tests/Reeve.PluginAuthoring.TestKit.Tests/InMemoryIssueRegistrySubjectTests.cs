@@ -1,4 +1,4 @@
-using FluentAssertions;
+using AwesomeAssertions;
 using Reeve.PluginAbstractions.Repairs;
 
 namespace Reeve.PluginAuthoring.TestKit.Tests;
