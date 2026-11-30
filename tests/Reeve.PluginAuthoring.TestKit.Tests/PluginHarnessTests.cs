@@ -1,6 +1,6 @@
 using System.Runtime.CompilerServices;
 using System.Runtime.Loader;
-using FluentAssertions;
+using AwesomeAssertions;
 using Reeve.PluginAbstractions;
 
 namespace Reeve.PluginAuthoring.TestKit.Tests;
