@@ -27,7 +27,7 @@ jobs:
           awk -v v="$VERSION" '$0 ~ "^## " { if (found) exit; found = index($0, "## " v " ") == 1; next } found' \
             CHANGELOG.md > release-notes.md
           grep -q '[^[:space:]]' release-notes.md
-      - uses: NuGet/login@v1
+      - uses: NuGet/login@8d196754b4036150537f80ac539e15c2f1028841 # v1
         id: login
         with:
           user: ${{ vars.NUGET_USER }}
