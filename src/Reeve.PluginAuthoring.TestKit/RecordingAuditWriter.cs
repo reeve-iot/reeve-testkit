@@ -37,7 +37,7 @@ public sealed class RecordingAuditWriter : IPluginAuditSink
         var entry = entries.FirstOrDefault(e => string.Equals(e.Action, action, StringComparison.Ordinal));
         if (entry is null)
         {
-            var actions = entries.Count == 0 ? "<none>" : string.Join(", ", entries.Select(e => e.Action));
+            var actions = entries.IsEmpty ? "<none>" : string.Join(", ", entries.Select(e => e.Action));
             throw new InvalidOperationException($"Expected an audit entry with action '{action}'. Observed: {actions}.");
         }
         return entry;
