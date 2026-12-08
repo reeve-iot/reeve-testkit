@@ -1,5 +1,8 @@
 # Reeve plugin TestKit
 
+`Reeve.PluginAuthoring.TestKit` is now released from [reeve-iot/reeve-sdk](https://github.com/reeve-iot/reeve-sdk) on
+the SDK's version line, from 1.4.0 onward. This repository holds the releases up to 1.1.0 and is archived.
+
 `Reeve.PluginAuthoring.TestKit` is an in-process test harness for [Reeve](https://github.com/reeve-iot/reeve) plugins.
 It loads your plugin DLL into a load context of its own, creates the plugin through its factory, and hands it an
 in-memory `IPluginHostServices` whose fakes record what the plugin does. Tests run with `dotnet test`, offline, with no
